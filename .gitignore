@@ -1,0 +1,30 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled dynamic and static libraries
+*.so
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+
+# Debug files
+*.log
+*.log.*
+
+# VSCode settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Build directories
+/build/
+/bin/
+/obj/
+
+# git
+.git
