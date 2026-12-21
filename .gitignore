@@ -15,8 +15,11 @@
 *.log
 *.log.*
 
-# VSCode settings
-.vscode/
+# VS Code settings
+.vscode/*
+!.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json
 
 # macOS
 .DS_Store
